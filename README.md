@@ -1,6 +1,5 @@
 # ESP32 Low-Cost Potentiostat | EEL-USP
 
-**Kelvin Thiago de Oliveira — Engenharia Física, EEL-USP**
 
 Instrumentação eletroquímica de baixo custo desenvolvida para caracterização experimental de materiais carbonosos derivados de Bambusa tuldoides, no contexto de pesquisa sobre baterias de íons de sódio.
 
