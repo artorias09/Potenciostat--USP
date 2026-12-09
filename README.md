@@ -5,7 +5,7 @@ Instrumentação eletroquímica de baixo custo desenvolvida para caracterizaçã
 
 ## Arquitetura
 
-ESP32, DAC MCP4725, ADC ADS1115, amplificadores LM324 e conversor transimpedância (TIA). INA219 utilizado como monitor auxiliar; LTC2400 investigado experimentalmente, sem integração final consolidada.
+ESP32, DAC MCP4725, ADC ADS1115, amplificadores LM324 e conversor transimpedância (TIA). INA219 utilizado como monitor auxiliar; LTC2400 investigado.
 
 ## Estrutura
 
